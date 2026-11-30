@@ -265,7 +265,6 @@ pip install anyio fastapi h11 httpcore httptools httpx sniffio starlette tornado
 | `إحصاء_التحميل` | `uvicorn.supervisors.statreload.StatReload` | دالة |
 | `إحصاء_التحميل_تشغيل` | `uvicorn.supervisors.statreload.StatReload.restart` | دالة |
 | `إحصاء_التحميل_ينبغي_تشغيل` | `uvicorn.supervisors.statreload.StatReload.should_restart` | دالة |
-| `إشارة_معالج` | `uvicorn.main.ChangeReload.signal_handler` | دالة |
 | `إعداد_بيئة` | `starlette.config.Environ` | دالة |
 | `إعداد_بيئة_خطأ` | `starlette.config.EnvironError` | دالة |
 | `إعداد_معرّف` | `starlette.config.undefined` | دالة |
@@ -462,12 +461,6 @@ pip install anyio fastapi h11 httpcore httptools httpx sniffio starlette tornado
 | `تصديق_اعتماد` | `starlette.authentication.AuthCredentials` | دالة |
 | `تصديق_تدفق` | `httpx.NetRCAuth.auth_flow` | دالة |
 | `تعريف_محلل` | `starlette.requests.cookie_parser` | دالة |
-| `تغيير_التحميل` | `uvicorn.main.ChangeReload` | دالة |
-| `تغيير_التحميل_أوقف` | `uvicorn.main.ChangeReload.shutdown` | دالة |
-| `تغيير_التحميل_بدء` | `uvicorn.main.ChangeReload.startup` | دالة |
-| `تغيير_التحميل_تشغيل` | `uvicorn.main.ChangeReload.restart` | دالة |
-| `تغيير_التحميل_شغّل` | `uvicorn.main.ChangeReload.run` | دالة |
-| `تغيير_التحميل_وقفة` | `uvicorn.main.ChangeReload.pause` | دالة |
 | `تفاعلي_عميل` | `websockets.cli.interactive_client` | دالة |
 | `تكبكليينت_صف` | `tornado.tcpclient.Tuple` | دالة |
 | `تنسيق_سطر` | `fastapi.applications.ServerErrorMiddleware.format_line` | دالة |
@@ -560,7 +553,6 @@ pip install anyio fastapi h11 httpcore httptools httpx sniffio starlette tornado
 | `رؤوس_تحقق_سوببروتوكولس` | `websockets.headers.validate_subprotocols` | دالة |
 | `رؤوس_سوببروتوكول` | `websockets.headers.Subprotocol` | دالة |
 | `رؤوس_مستقبَل` | `tornado.httputil.HTTPMessageDelegate.headers_received` | دالة |
-| `رئيسي_ليفيسبان_نوع` | `uvicorn.main.LifespanType` | دالة |
 | `رابط_concat` | `tornado.auth.url_concat` | دالة |
 | `رابط_لأجل` | `fastapi.Request.url_for` | دالة |
 | `رابط_محلل_ويب_URL` | `httptools.parser.url_parser.URL` | دالة |
@@ -1085,7 +1077,6 @@ pip install anyio fastapi h11 httpcore httptools httpx sniffio starlette tornado
 | `ويب_IO_حلقة_كونفيجورابلي_افتراضي_2` | `tornado.testing.IOLoop.configurable_default` | دالة |
 | `ويب_IO_حلقة_كونفيجورابلي_قاعدة_2` | `tornado.testing.IOLoop.configurable_base` | دالة |
 | `ويب_JSON_استجابة_صيّر_2` | `fastapi.routing.JSONResponse.render` | دالة |
-| `ويب_LIFESPAN_CHOICES` | `uvicorn.main.LIFESPAN_CHOICES` | دالة |
 | `ويب_MIGHT_SWITCH_PROTOCOL` | `h11.MIGHT_SWITCH_PROTOCOL` | دالة |
 | `ويب_SSLIO_تدفق_كتابة` | `tornado.iostream.SSLIOStream.writing` | دالة |
 | `ويب_URL_استبدال_7` | `starlette.routing.URL.replace` | دالة |
@@ -1297,7 +1288,6 @@ pip install anyio fastapi h11 httpcore httptools httpx sniffio starlette tornado
 | `يتيرتوولس_كرّر` | `anyio.itertools.repeat` | دالة |
 | `يتيرتوولس_مضغوط_أطول` | `anyio.itertools.zip_longest` | دالة |
 | `يتيرتوولس_نجمة` | `anyio.itertools.starmap` | دالة |
-| `ينبغي_تشغيل` | `uvicorn.main.ChangeReload.should_restart` | دالة |
 | `يندبوينتس_أرسل` | `starlette.endpoints.Send` | دالة |
 | `يندبوينتس_استقبال` | `starlette.endpoints.Receive` | دالة |
 | `يندبوينتس_حرفي` | `starlette.endpoints.Literal` | دالة |
