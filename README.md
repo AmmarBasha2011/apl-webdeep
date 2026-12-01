@@ -429,7 +429,6 @@ pip install anyio fastapi h11 httpcore httptools httpx sniffio starlette tornado
 | `بايرويسي` | `anyio.itertools.pairwise` | دالة |
 | `بدء` | `uvicorn.lifespan.off.LifespanOff.startup` | دالة |
 | `بروتوكول_سوببروتوكول` | `websockets.legacy.protocol.Subprotocol` | دالة |
-| `بريد_نص_تحقق` | `fastapi.openapi.models.EmailStr.validate` | دالة |
 | `بريفليجهت_استجابة` | `fastapi.middleware.cors.CORSMiddleware.preflight_response` | دالة |
 | `بسيط_استجابة` | `fastapi.middleware.cors.CORSMiddleware.simple_response` | دالة |
 | `بسيط_مستخدم` | `starlette.authentication.SimpleUser` | دالة |
