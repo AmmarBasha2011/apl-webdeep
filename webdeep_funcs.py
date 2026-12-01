@@ -412,7 +412,6 @@ WEBD_FUNCS = {
     "بايرويسي": "anyio.itertools.pairwise",
     "بدء": "uvicorn.lifespan.off.LifespanOff.startup",
     "بروتوكول_سوببروتوكول": "websockets.legacy.protocol.Subprotocol",
-    "بريد_نص_تحقق": "fastapi.openapi.models.EmailStr.validate",
     "بريفليجهت_استجابة": "fastapi.middleware.cors.CORSMiddleware.preflight_response",
     "بسيط_استجابة": "fastapi.middleware.cors.CORSMiddleware.simple_response",
     "بسيط_مستخدم": "starlette.authentication.SimpleUser",
