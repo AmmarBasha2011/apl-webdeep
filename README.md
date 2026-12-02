@@ -192,8 +192,6 @@ pip install anyio fastapi h11 httpcore httptools httpx sniffio starlette tornado
 | `routing_احصل_اسم` | `fastapi.routing.get_name` | دالة |
 | `routing_احصل_باراميتيرليسس_فرعي_ديبيندانت` | `fastapi.routing.get_parameterless_sub_dependant` | دالة |
 | `routing_احصل_ديبيندانت` | `fastapi.routing.get_dependant` | دالة |
-| `routing_احصل_متن_حقل` | `fastapi.routing.get_body_field` | دالة |
-| `routing_احصل_مسطّح_ديبيندانت` | `fastapi.routing.get_flat_dependant` | دالة |
 | `routing_احصل_مُنوَّع_أرجع_توضيحي` | `fastapi.routing.get_typed_return_annotation` | دالة |
 | `routing_استقبال` | `starlette.routing.Receive` | دالة |
 | `routing_اطلب_استجابة` | `starlette.routing.request_response` | دالة |
@@ -272,7 +270,6 @@ pip install anyio fastapi h11 httpcore httptools httpx sniffio starlette tornado
 | `إلى_آسينيو_مستقبل` | `tornado.platform.asyncio.to_asyncio_future` | دالة |
 | `إلى_تورنادو_مستقبل` | `tornado.platform.asyncio.to_tornado_future` | دالة |
 | `إلى_مفسّر_أخير` | `anyio.to_interpreter.Final` | دالة |
-| `إلى_مفسّر_إنشاء` | `anyio.to_interpreter.create` | دالة |
 | `إلى_مفسّر_الحزمة` | `anyio.to_interpreter.Unpack` | دالة |
 | `إلى_مفسّر_شغّل_زامن` | `anyio.to_interpreter.run_sync` | دالة |
 | `إنشاء_متن_نموذج` | `fastapi.dependencies.utils.create_body_model` | دالة |
@@ -297,7 +294,6 @@ pip install anyio fastapi h11 httpcore httptools httpx sniffio starlette tornado
 | `احجب_بورتال_نداء` | `anyio.abc.BlockingPortal.call` | دالة |
 | `احذف_تعريف` | `fastapi.Response.delete_cookie` | دالة |
 | `احصل_API` | `fastapi.applications.get_openapi` | دالة |
-| `احصل_API_أمان_تعريفات` | `fastapi.openapi.utils.get_openapi_security_definitions` | دالة |
 | `احصل_API_عملية_وصفية` | `fastapi.openapi.utils.get_openapi_operation_metadata` | دالة |
 | `احصل_API_مسار` | `fastapi.openapi.utils.get_openapi_path` | دالة |
 | `احصل_HTTP_عميل` | `tornado.testing.AsyncHTTPSTestCase.get_http_client` | دالة |
@@ -463,7 +459,6 @@ pip install anyio fastapi h11 httpcore httptools httpx sniffio starlette tornado
 | `تفاعلي_عميل` | `websockets.cli.interactive_client` | دالة |
 | `تكبكليينت_صف` | `tornado.tcpclient.Tuple` | دالة |
 | `تنسيق_سطر` | `fastapi.applications.ServerErrorMiddleware.format_line` | دالة |
-| `تنفيذ_فشل` | `anyio.to_interpreter.ExecutionFailed` | دالة |
 | `تهيئة_رؤوس` | `fastapi.Response.init_headers` | دالة |
 | `توافيق_تتبع_إرجاع` | `anyio.itertools.combinations_with_replacement` | دالة |
 | `توجيه_استجابة` | `fastapi.responses.RedirectResponse` | دالة |
@@ -1007,7 +1002,6 @@ pip install anyio fastapi h11 httpcore httptools httpx sniffio starlette tornado
 | `هتتبسريديريكت_نطاق` | `starlette.middleware.httpsredirect.Scope` | دالة |
 | `هتتبكوري_شبكة_خطأ` | `httpcore.NetworkError` | دالة |
 | `هو_valid_ip` | `tornado.netutil.is_valid_ip` | دالة |
-| `هو_اتحاد_من_قاعدة_نماذج` | `fastapi.dependencies.utils.is_union_of_base_models` | دالة |
 | `هو_بايتات_أو_نونابلي_بايتات_توضيحي` | `fastapi.dependencies.utils.is_bytes_or_nonable_bytes_annotation` | دالة |
 | `هو_بايدانتك_V_1_نموذج_نسخة` | `fastapi.encoders.is_pydantic_v1_model_instance` | دالة |
 | `هو_تعيين` | `starlette.middleware.opentelemetry.Status.is_unset` | دالة |
@@ -1032,7 +1026,6 @@ pip install anyio fastapi h11 httpcore httptools httpx sniffio starlette tornado
 | `وتيل_ارفع_exc_معلومة` | `tornado.util.raise_exc_info` | دالة |
 | `وتيل_دوكتيستس` | `tornado.util.doctests` | دالة |
 | `وتيل_كونفيجورابلي` | `tornado.util.Configurable` | دالة |
-| `وتيلس_احصل_تحقق_مستعار` | `fastapi.openapi.utils.get_validation_alias` | دالة |
 | `وتيلس_احصل_قيمة_أو_افتراضي` | `fastapi.utils.get_value_or_default` | دالة |
 | `وتيلس_احصل_مسار_معامل_أسماء` | `fastapi.utils.get_path_param_names` | دالة |
 | `وتيلس_احصل_مسطّح_معاملات` | `fastapi.openapi.utils.get_flat_params` | دالة |
@@ -1138,12 +1131,6 @@ pip install anyio fastapi h11 httpcore httptools httpx sniffio starlette tornado
 | `ويب_خادم_سوببروتوكول_3` | `websockets.sync.server.Subprotocol` | دالة |
 | `ويب_خادم_فعّل_خادم_بيرميسساجي_مناخي` | `websockets.sync.server.enable_server_permessage_deflate` | دالة |
 | `ويب_خلفية_خلفية_مهام` | `starlette.background.BackgroundTasks` | دالة |
-| `ويب_ديبيندانت_مؤقتة_مفتاح_3` | `fastapi.routing.Dependant.cache_key` | دالة |
-| `ويب_ديبيندانت_محسوب_نطاق_2` | `fastapi.routing.Dependant.computed_scope` | دالة |
-| `ويب_ديبيندانت_هو_تعاونية_للاستدعاء_2` | `fastapi.routing.Dependant.is_coroutine_callable` | دالة |
-| `ويب_ديبيندانت_هو_متزامن_مولد_للاستدعاء_2` | `fastapi.routing.Dependant.is_async_gen_callable` | دالة |
-| `ويب_ديبيندانت_هو_مولد_للاستدعاء_2` | `fastapi.routing.Dependant.is_gen_callable` | دالة |
-| `ويب_ديبيندانت_واوته_سكوبيس_2` | `fastapi.routing.Dependant.oauth_scopes` | دالة |
 | `ويب_رؤوس_جيتليست_10` | `starlette.routing.Headers.getlist` | دالة |
 | `ويب_رؤوس_خام_10` | `starlette.routing.Headers.raw` | دالة |
 | `ويب_رؤوس_عناصر_10` | `starlette.routing.Headers.items` | دالة |
