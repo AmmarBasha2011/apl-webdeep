@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة webdeep للغة APL
 
 كلمات عربية للغة APL تلف anyio, fastapi, h11, httpcore, httptools, httpx, sniffio, starlette, tornado, uvicorn, websockets.
